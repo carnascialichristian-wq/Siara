@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIARA - Ascensori</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: white;
+            color: #333;
+        }
+        header {
+            background-color: red;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #f2f2f2;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: red;
+        }
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        footer {
+            background-color: #f2f2f2;
+            color: #333;
+            padding: 20px;
+            text-align: center;
+        }
+        input, textarea {
+            padding: 10px;
+            margin: 5px 0;
+            width: 100%;
+            max-width: 400px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: red;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: darkred;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SIARA Ascensori</h1>
+    <p>Soluzioni affidabili per ascensori e montacarichi</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#chi-siamo">Chi Siamo</a>
+    <a href="#servizi">Servizi</a>
+    <a href="#contatti">Contatti</a>
+</nav>
+
+<section id="home">
+    <h2>Benvenuti in SIARA</h2>
+    <p>Leader nel settore degli ascensori, offriamo qualità, sicurezza e assistenza continua.</p>
+</section>
+
+<section id="chi-siamo">
+    <h2>Chi Siamo</h2>
+    <p>SIARA è un’azienda specializzata nella progettazione, installazione e manutenzione di ascensori, con anni di esperienza nel settore.</p>
+</section>
+
+<section id="servizi">
+    <h2>I Nostri Servizi</h2>
+    <ul>
+        <li>Installazione di ascensori</li>
+        <li>Manutenzione ordinaria e straordinaria</li>
+        <li>Montacarichi e soluzioni personalizzate</li>
+        <li>Assistenza rapida e professionale</li>
+    </ul>
+</section>
+
+<section id="contatti">
+    <h2>Contattaci</h2>
+    <form>
+        <input type="text" placeholder="Nome" required><br>
+        <input type="email" placeholder="Email" required><br>
+        <textarea placeholder="Messaggio" rows="5" required></textarea><br>
+        <button type="submit">Invia</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 SIARA Ascensori. Tutti i diritti riservati.</p>
+</footer>
+
+</body>
+</html>
